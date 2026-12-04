@@ -5,4 +5,5 @@
 
 A Repository to store and version all of my C# and .NET studies.
 
-- [01-NumberGuessingGame](./01-NumberGuessingGame/)
+- [01 - Number Guessing Game](./01-NumberGuessingGame/)
+- [02 - Top Five Leader Board](./02-TopFiveLeaderboard/)
