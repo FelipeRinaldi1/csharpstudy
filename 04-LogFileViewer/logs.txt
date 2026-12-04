@@ -1,0 +1,10 @@
+[11:14:50] First Log 
+[11:14:50] Second Log 
+[11:15:00] First Log 
+[11:15:00] Second Log 
+[11:15:05] First Log 
+[11:15:05] Second Log 
+[11:15:10] First Log 
+[11:15:10] Second Log 
+[12:24:32] First Log 
+[12:24:32] Second Log 

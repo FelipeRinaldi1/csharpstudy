@@ -6,3 +6,9 @@ A C# algorithm that:
 
 - Calculates Taxes;
 - Calculates Total Values;
+
+## How to run
+
+```bash
+dotnet run
+```
