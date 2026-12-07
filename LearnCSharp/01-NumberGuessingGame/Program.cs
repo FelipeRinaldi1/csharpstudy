@@ -3,7 +3,7 @@
 int rightNumber = rand.Next(1, 7);
 
 Console.WriteLine("Welcome to the Number Guessing game!");
-Console.WriteLine("How does it works: a number randomly generated (numbers from 1 to 6) and you supose to guess it!");
+Console.WriteLine("How does it works: a number randomly generated (numbers from 1 to 6) and you suppose to guess it!");
 while (true)
 {
     Console.Write("Insert a number: ");
@@ -17,7 +17,7 @@ while (true)
         }
         if (number != rightNumber)
         {
-            Console.WriteLine("Oh no, unfortunally your guess is wrong.");
+            Console.WriteLine("Oh no, unfortunately your guess is wrong.");
             continue;
         }
         Console.WriteLine($"Congratulations, you guess '{guessTry}' is right!");
